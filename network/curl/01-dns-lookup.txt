@@ -1,0 +1,21 @@
+=== A Record (IPv4) ===
+Server:		10.255.255.254
+Address:	10.255.255.254#53
+
+Non-authoritative answer:
+Name:	jsonplaceholder.typicode.com
+Address: 172.67.167.151
+Name:	jsonplaceholder.typicode.com
+Address: 104.21.59.19
+
+
+=== AAAA Record (IPv6) ===
+Server:		10.255.255.254
+Address:	10.255.255.254#53
+
+Non-authoritative answer:
+Name:	jsonplaceholder.typicode.com
+Address: 2606:4700:3033::6815:3b13
+Name:	jsonplaceholder.typicode.com
+Address: 2606:4700:3037::ac43:a797
+

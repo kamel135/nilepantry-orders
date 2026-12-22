@@ -1,0 +1,6 @@
+http_code: 200
+time_namelookup: 0.064730s
+time_connect: 0.122053s
+time_appconnect: 0.200314s
+time_starttransfer: 0.271019s
+time_total: 0.272597s
