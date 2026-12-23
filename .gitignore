@@ -1,11 +1,13 @@
-# OS files
+# OS & editor files
 .DS_Store
 Thumbs.db
 Desktop.ini
-
-# Editor settings
 .vscode/
-
-# Logs and temp files
-*.log
+.idea/
+*.swp
 *.tmp
+
+# Temporary files
+*.bak
+*.log
+node_modules/
